@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AventuraChanante")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+37b5c92be9c25b587a388e08a467efc89ac7682b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5eabbedf7738e35a1f228905a2c8f3e5c2cbc7e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("AventuraChanante")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AventuraChanante")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
